@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="autotextwhatsapp.vcxproj" Id="0256feee-b88b-4aad-bd1b-d818bb41c501" />
+</Solution>
